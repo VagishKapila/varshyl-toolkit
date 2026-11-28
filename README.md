@@ -1,5 +1,7 @@
 # Varshyl Toolkit
 
+A product of [Varshyl Inc.](https://varshyl.com/) — explore our AI innovation lab and connected product family.
+
 Independent, composable npm packages for building Capacitor + web SaaS apps. Each module ships its own server logic, React UI, SQL migrations, and adapter contract — install only what you need, pin versions independently, and keep your user data in your own database.
 
 ## Quick start — recommended install order
