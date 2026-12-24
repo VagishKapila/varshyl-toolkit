@@ -1,12 +1,12 @@
 # Pilot v2 • review reconciliation proposal, not generated
 
-Fictional non-biographical story. Approved core character references remain private. Do not invent real relatives' appearances. Current revised host is a working reference; owner reviews final likeness in the representative sample. No new cast or paid production authorized here.
+Fictional non-biographical story. Approved core character references remain private. Do not invent real relatives' appearances. Owner has selected the revised host for this three-character storyboard; preserve this working likeness. No new cast or paid production authorized here.
 
 **Idea:** he offers his only treasure; they make room for him.
 
 | Time | Action / framing | Sound / text |
 |---|---|---|
-| 0–3 | Tight on visibly mismatched rabbit ear. Pull wider: puppy shields/nuzzles it against a small drift, emerald bandana clearly visible. One clear action; no knot tying. | Small cloth/paw sounds proposed; curious score, no logo/title opening. Whether short hook text helps is a storyboard test, not predetermined. |
+| 0–3 | Tight on visibly mismatched rabbit ear. Pull wider: puppy shields/nuzzles it against a small drift, emerald bandana clearly visible. One clear action; no knot tying. | Small cloth/paw sounds proposed; curious score, no logo/title opening. Owner requires opening text; selected storyboard hook is “His favourite thing…” / “What would you give?” from the first moment. |
 | 3–7 | Loosely tied ribbon trails; he stumbles gently and lifts his nose with a dust of snow. Rabbit stays with him, bow stays on rabbit. | Brief playful accent. No dramatic suffering or complex tumbling. |
 | 7–11 | Woman kneels, offers treat; puppy approaches. Host warm reaction only if current reference/approval permits. | Music eases; wordless default, no obligatory voice. |
 | 11–16 | Puppy pauses with rabbit close, then releases it into her hand instead of taking treat. Paw/hand/toy contact staged clearly. | Sound thins at release; warm lift after, not over recognition. |

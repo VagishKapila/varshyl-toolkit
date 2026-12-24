@@ -7,9 +7,9 @@ Claim by adding receipt with work ID, lane, exact commit, input versions and sta
 | KF-REVIEW-CODEX | Codex | drafted | Independent story/art and marketing-lens notes; not Claude/Muse opinions |
 | KF-REVIEW-CLAUDE | Claude | packet review received; skill fetch gaps recorded | requests/CLAUDE.md → reviews/claude.md |
 | KF-REVIEW-MUSE | Muse | received; Codex imported summary | requests/MUSE.md → reviews/muse.md |
-| KF-RECONCILE | Codex | proposal ready for owner | Both actual reviews received. PILOT-V2-PROPOSAL.md and reviews/RECONCILIATION.md record proposals |
+| KF-RECONCILE | Codex | revised story approved for storyboard | Both actual reviews received. PILOT-V2-PROPOSAL.md and reviews/RECONCILIATION.md record proposals |
 | KF-CAST | Codex + owner | waiting references | Private family roster; lock core host likeness first |
-| KF-STORYBOARD | assigned after review | held | Six accurate frames, no new paid animation |
+| KF-STORYBOARD | Codex | review ready, existing-art planning board | storyboard.html and storyboard-scenes-v2.json; new action frames not generated |
 | KF-SAMPLE | unassigned | held | One priced/approved scene proving acting and sound |
 | KF-PILOT | unassigned | held | Full 30sec project, sound stems and verified master |
 | KF-RELEASE | owner approval, operator TBD | not scheduled | exact final video/caption/account/date |

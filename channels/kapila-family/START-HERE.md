@@ -21,3 +21,6 @@ Independent review of STORY.md and GROWTH.md, not production. Read request assig
 ## Privacy and paths
 
 [PRIVATE-ASSETS](PRIVATE-ASSETS.md). Approved artwork and existing sound are local-only for now. Verify access before claiming you have them. No link here authorizes public image transfer.
+
+## Latest owner steering — storyboard approved to develop
+Use revised story and the puppy, woman and revised host only; extended family later. Always include attractive on-screen text with immediate hooks. Christmas Eve release is the priority, but final film is not yet generated. Existing personal Instagram and TikTok chosen; owner will give access when ready. Owner clarified family publicity is acceptable; selected generated character sheet shared for review, no raw family photos uploaded. Free storyboard delivered using existing art; no new generation credits.

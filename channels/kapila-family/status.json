@@ -1,6 +1,6 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "independent-reviews-complete;owner-story-decision-next",
+  "phase": "storyboard-ready-for-review;no-new-generation",
   "repository_public": true,
   "publication_approved": false,
   "paid_generation_approved": false,
@@ -19,7 +19,7 @@
   "cast": {
     "puppy": "approved",
     "woman": "approved-fictional",
-    "host": "revision-awaiting-approval",
+    "host": "selected-for-current-storyboard",
     "extended": "awaiting-references"
   },
   "release_target": {
@@ -27,5 +27,22 @@
     "finale": "2027-01-01T08:00:00-08:00",
     "state": "proposed-not-scheduled"
   },
-  "reconciliation": "PILOT-V2-PROPOSAL.md"
+  "reconciliation": "PILOT-V2-PROPOSAL.md",
+  "story_approved_for_development": true,
+  "platforms": {
+    "instagram": "existing-personal-account;access-to-follow",
+    "tiktok": "existing-personal-account;access-to-follow"
+  },
+  "storyboard": {
+    "html": "storyboard.html",
+    "scenes": "storyboard-scenes-v2.json",
+    "type": "existing-art planning preview, not generated action frames",
+    "new_generation_credits": 0
+  },
+  "sample_quote": {
+    "credits": 400,
+    "seconds": 10,
+    "generation_started": false,
+    "scope": "one character acting sample only; no full-film or new sound approval"
+  }
 }

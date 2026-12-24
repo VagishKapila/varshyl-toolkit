@@ -29,3 +29,6 @@ Claude and Muse may make movie parts only after verifying their actual available
 5. Publish only that approved scope; record actual public URL and results.
 
 Nine proposed main releases run Christmas Eve through January 1 morning, with optional companion cuts for 10–20 total outputs. No date implies an upload has been scheduled or a film is ready.
+
+## Current visual review
+[Six-frame HTML storyboard](storyboard.html) · [Approved three-character sheet](assets/approved-characters-v2.png) · [Exact timing and text](storyboard-scenes-v2.json). The HTML is a planning preview using existing art crops; described actions are not newly generated frames. Open the local copy in a browser for playback; GitHub source view is not the final film.
