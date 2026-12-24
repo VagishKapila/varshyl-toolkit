@@ -25,3 +25,6 @@ Return per language/platform: exact filename+checksum, owner approval scope, acc
 
 ## Local sample/source location
 Same authorized Mac: channels/kapila-family/.local/production-30s/ contains sample, original3clips, six text PNG overlays, text script, assembly filter, original30sWAV and matching continuation. Final sample filename Kapila-Family-His-Only-Gift-30s-Sample.mp4. Public Git does not automatically transfer these local files to another machine. Request an owner-authorized file transfer if needed; never substitute still animation.
+
+## Superseding delivery: actual exports now in shared Git
+Corrected files and SHA256 manifest now live under releases/christmas/. The earlier local-only transfer blocker is resolved by real MP4 uploads, not merely another path note. Muse must download the files and verify ending/sound/account before publishing.

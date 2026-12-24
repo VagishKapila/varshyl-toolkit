@@ -39,3 +39,9 @@ Latest owner authorized full30sec paid sample, text and music. Produced3planned1
 
 ## Owner feedback and release lane update
 Owner: full30sec sample is a good start; Muse to handle personal Instagram/TikTok publishing, tags and Stories and return verified links. Codex updates channel. Christmas-only ending requested, bold Merry Christmas; remove HappyNewYear from Christmas film, separate Jan1 release. English/Spanish planned. RELEASE-HANDOFF.md records required local text edit and actual-publication receipts. NEXT-EPISODE.md proposes Empty Box; no fresh research or results claimed. No new credits spent or posts made by Codex.
+
+## Owner correction • actual film transfer required
+Muse reports no file on its machine, no Christmas-only EN/ES exports and TikTok access still unconfirmed. Codex accepts production ownership: regenerate no visuals/audio, replace text locally and deliver actual downloadable files in shared repo with hashes, not local paths alone. Instagram destination owner reports @vagishk4u; TikTok exact handle/access and personal YouTube channel URL still require Muse verification. No uploads claimed live. Video2 original three-brother concepts permitted without photos, characters/storyboard before credits.
+
+## Christmas EN/ES production repair
+Corrected both full30sec exports from original sections/music, bold Christmas-only endings, all Spanish on-screen story text localized. Full decode/spec checks passed; ending frames visually checked. Actual MP4s committed under releases/christmas with SHA256 manifest for cross-machine transfer. Listening not claimed. Zero additional generation credits.

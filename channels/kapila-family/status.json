@@ -1,6 +1,6 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "christmas-ending-edit-and-muse-release-handoff",
+  "phase": "corrected-en-es-files-delivered;Muse-intake-next",
   "repository_public": true,
   "publication_approved": "owner assigns Muse personal-account release; ending edit and account access/verification still required",
   "paid_generation_approved": "one full30s sample per latest owner instruction",
@@ -52,5 +52,6 @@
   ],
   "christmas_ending": "Christmas only; bold title; no NewYear",
   "publisher": "Muse",
-  "live_urls": {}
+  "live_urls": {},
+  "media_delivery": "releases/christmas/manifest.json"
 }
