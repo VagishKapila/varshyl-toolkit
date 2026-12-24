@@ -1,5 +1,7 @@
 # Video two • The Empty Box • character/storyboard stage only
 
+Latest owner explicitly requests showing the three animated boys and video-two storyboard now, with host more human-looking, and prohibits spending video credits before review. This authorizes still concept images for this review, superseding the earlier intake-only image hold below. Two built-in image-generation assets requested: character lineup and six-panel storyboard. No Runway/video/music generation. Review assets are proposals, not approved final cast or motion.
+
 Owner approves development with three young-adult male characters. No photo likeness required: create original attractive Indian-American young-adult concepts, not claims of exact real-family resemblance. Two are 18-year-old fraternal twins, clearly distinguishable; older brother in his twenties. All approximately6ft1–6ft2, healthy athletic/normal proportions, full natural hair, polished but appealing stylized3D detail matching approved puppy/woman/host. Do not make identical cloned twins, children, exaggerated bodybuilders or stereotypes. Sample references owner plans to show may refine design.
 
 Working IDs: BOY-A (twin, swept textured dark hair), BOY-B (twin, distinct curly dark hair), BOY-C (older brother, distinct neat dark hair). Hair/outfits/personality are proposed design differentiation, not biographical facts. Owner reviews one character sheet, then storyboard, BEFORE any generation credits. No new paid/image/video generation authorized by this brief. Later family additions remain backlog, not pilot requirements.
