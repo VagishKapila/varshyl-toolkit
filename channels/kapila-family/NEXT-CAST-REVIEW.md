@@ -1,5 +1,7 @@
 # Extended cast — still character review
 
+Resolved owner correction: new floral-shirt reference explicitly shows Gariema. Earlier round/broad face rejected as inaccurate. Revise only her panel using narrower oval face, leaner cheeks and tapered jaw, distinctive smile and swept-back dark hair, floral collared shirt. Do not globally slim family or change other approved portraits. Dad Subhash stays clean-shaven. New source retained locally as .local/gariema-reference-floral.png. No video generation.
+
 Latest corrections: owner accepts first sheet generally but dislikes Gariema's representation. Confirmed spelling G-A-R-I-E-M-A. “Gariema in the flower shirt” is unresolved: asked whether this requests a floral outfit, since supplied source maps her to striped sweater. Do not guess a different person. Father is Subhash; owner explicitly requests removing moustache. Targeted correction preserves all other approved features. A more-cartoon retry initiated before owner's acceptance failed with connection error; no usable result, no video credits. Do not repeat global restyle after acceptance. Gariema face/outfit revision remains pending clarification.
 
 Owner correction: boys are finished/approved. Do not reinterpret previous unclear transcript as a muscular-build or height revision. Current task is two nieces raised as daughters, two sisters, then parents. Owner authorizes borrowing recognizable features from supplied family photo; parents should retain more personal facial character while remaining animated. Other cast can be more stylized, with individual traits drawn from reference. Host remains the approved more-human character. No video generation authorized in this step.
@@ -11,3 +13,5 @@ Prompt direction: warm premium dimensional 3D, six distinct age-appropriate adul
 Startup instructions consulted; previously recorded shared skill-coverage gaps remain, no claim of exhaustive reread. No video, music or audio generation and no posting. Preserve approved boys and Empty Box story.
 
 Corrected sheet: assets/extended-family-concepts-v2.png. Visually verified Subhash clean-shaven and GARIEMA spelled correctly. Other approved characters retained. Gariema resemblance/floral-shirt clarification still pending; no claim that her face correction is complete. No video credits spent.
+
+Latest candidate assets/extended-family-concepts-v3.png visually checked: Gariema narrower face, swept-back hair and floral shirt; label correct; Subhash remains clean-shaven. Other portraits visually retained. Await owner resemblance approval, no video credits.
