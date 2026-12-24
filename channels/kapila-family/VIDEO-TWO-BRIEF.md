@@ -7,6 +7,8 @@ Working IDs: BOY-A (twin, swept textured dark hair), BOY-B (twin, distinct curly
 Story: brothers proudly present an elaborate puppy toy. Puppy chooses cardboard box. They laugh and kneel to play with him. Emotional payoff is their company. Keep original rabbit visible as continuity but don't repeat the sacrifice plot. Opening text “We got him the perfect gift…”; payoff “Turns out, he wanted us.” Spanish storyboard/copy required. Do not generate new family members speculatively.
 
 ## Shared roles
+
+Latest owner supplied an annotated family-photo reference. Codex retained photo and owner-labelled screen-position map in local reference records. Use it loosely to distinguish original animated cast; host stays more human, other characters more animated. Three-brother scope remains; do not add the full household or the explicitly excluded guest. A previously described partner is now confirmed by owner as a husband. Name-to-twin/older-brother mapping is not confirmed: do not guess from appearance. Preserve requested full-haired young-adult character treatment. No new generation authorized or performed during reference intake.
 Codex: concept sheet/storyboard intake and continuity. Claude: script/shot feasibility critique. Muse: packaging and pilot-results-informed recommendations. Existing season/credit/text/music rules remain. Read current log before acting. No view guarantee. Christmas film distribution is separate urgent task; do not let new character production delay it.
 
 ## Owner-supplied character references — latest direction
