@@ -1,0 +1,7 @@
+# Full 30-second sample • produced for review
+
+Owner explicitly approved credits for ONE full30sec sample with real motion, text and music, superseding prior10sec-only proposal. Three planned10sec story sections at400credits each =1200 Runway credits, no variants/retries. Original30sec instrumental generated through Sound, WAV+matching continuation saved privately. No speech or extra foley in this sample; music-only treatment intentional for first review. No source video audio existed (silent generated visuals).
+
+Final local file: .local/production-30s/Kapila-Family-His-Only-Gift-30s-Sample.mp4. Editable text script, overlays, assembly filter, original sections and sound stored beside it. Full30.000sec,1080x1920,30fps,H264/AAC,33409571bytes. Full decode passed. Contact sheets reviewed at multiple points in each shot: genuine puppy/people movement, handover visible, rabbit accepted, no extra generation. Six text beats composited locally, final family signature included.
+
+Limitations: direct audio listening unavailable in this model (audio input omitted by runtime), so soundtrack listening/balance NOT claimed passed. Actual source clips slightly vary staging/background between cuts, and production is a sample awaiting owner creative review, not a claim of perfect continuity. No public posting or account access yet. Full200-document skill reread remains incomplete; current channel rules, relevant marketing/story/growth/finishing guidance consulted, no claim of universal coverage.

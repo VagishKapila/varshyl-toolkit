@@ -1,9 +1,9 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "storyboard-ready-for-review;no-new-generation",
+  "phase": "full-30s-sample-ready-for-owner-review",
   "repository_public": true,
   "publication_approved": false,
-  "paid_generation_approved": false,
+  "paid_generation_approved": "one full30s sample per latest owner instruction",
   "full_shared_skill_review_complete": false,
   "claude": {
     "status": "packet-review-received;canonical-skill-fetch-gaps",
@@ -44,5 +44,6 @@
     "seconds": 10,
     "generation_started": false,
     "scope": "one character acting sample only; no full-film or new sound approval"
-  }
+  },
+  "sample_actual_video_credits": 1200
 }
