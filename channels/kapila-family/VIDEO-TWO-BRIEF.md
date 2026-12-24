@@ -8,3 +8,14 @@ Story: brothers proudly present an elaborate puppy toy. Puppy chooses cardboard 
 
 ## Shared roles
 Codex: concept sheet/storyboard intake and continuity. Claude: script/shot feasibility critique. Muse: packaging and pilot-results-informed recommendations. Existing season/credit/text/music rules remain. Read current log before acting. No view guarantee. Christmas film distribution is separate urgent task; do not let new character production delay it.
+
+## Owner-supplied character references — latest direction
+
+Owner: “Mine looks more human, the rest can be very animated style. The kids can be like that.” Preserve the approved host likeness and age; do not apply the boys' exaggerated proportions to him. Keep the approved girl and puppy consistent.
+
+- https://www.instagram.com/meetbaileyofficial/reel/Dg_IX_nRdbT/ — visually reviewed a visible frame: stylized young-adult couple, full sculpted wavy hair, strong eyebrows, expressive enlarged eyes, softened adult facial structure, detailed clothes and warm dimensional lighting. Account @meetbaileyofficial. Visible 12.2K likes, not a verified view count.
+- https://www.instagram.com/p/DhMdD-qCZui/ — visually reviewed the paused frame: young-adult couple on a sofa beside a Christmas tree; male has tousled dark hair, strong brows and long softened facial structure; female has large expressive eyes and sculpted red hair. Detailed knit fabric, warm lamp/tree lighting and believable environment support clearly animated characters. Account @littlejoy_foryou. Visible 28.9K likes, not a verified view count.
+
+These are visual-style references, not permission to copy their characters, faces, footage, music or stories. Review was muted and does not establish either reel's complete narrative, motion quality or audience reach. No generation credits spent on this review.
+
+Character-sheet direction: three original tall young-adult brothers, appealing stylized 3D faces, expressive eyes without baby proportions, full distinct hair, tactile holiday clothes and warm cinematic lighting. Twin A swept textured hair; twin B curly hair and distinct facial structure; older brother slightly more mature face and neat hair. These remain proposed design choices, not asserted real-family traits. Show all three together with the existing host, girl and puppy for scale/style consistency before production. Character sheet and timed storyboard remain the next review gate; do not start paid video generation.
