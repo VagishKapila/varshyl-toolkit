@@ -58,7 +58,7 @@
   "episode_02": {
     "title": "The Empty Box",
     "owner": "Claude",
-    "stage": "handoff-prepared;delivery-pending",
+    "stage": "Claude assignment sent and acknowledged; capabilities checking; Muse assignment sent",
     "packet": "EPISODE-02-HANDOFF.md",
     "script": "VIDEO-TWO-STORYBOARD.md",
     "video_credit_budget": "not numerically authorized; no unpriced metered generation",
