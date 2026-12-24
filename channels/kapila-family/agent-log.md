@@ -12,3 +12,14 @@ Documentation link/JSON checks and diff review performed. Full pnpm verify attem
 
 ## Public payload correction
 Initial GitHub push was blocked by automatic approval review because relationship details remained in a public brief. No upload occurred. Removed actual relationship/composition details from all public channel documents, retained those in ignored private storage, and rechecked the staged paths. Public episode roles are fictional non-biographical creative concepts, not actual family records.
+
+## 2026-12-24 ~12:00 PT • actual app dispatch
+Codex sent independent review requests through the existing signed-in Claude desktop and Muse desktop accounts, both at input commit f1364c73004874b508f7ae0151ed049c7ebebb2e. Sent messages verified visible; Muse typing, Claude acknowledged target and is processing a read-only fallback. Dedicated session links kept in ignored private local storage. This is actual dispatch, not completed review.
+
+Claude requested adding repository push access. No new push access granted; directed to read public files and respond in chat for Codex to import. Billed Claude CLI not run. No movies generated, credits spent, posts scheduled or published.
+
+## 2026-12-24 PT • Muse actual review received
+Input f1364c73004874b508f7ae0151ed049c7ebebb2e. Codex read Muse's full document in dedicated chat and imported an attributed summary at reviews/muse.md, because Muse reports GitHub write unavailable. No claim that Muse committed. Muse reports editing/assembly possible but consistent 3D acting not free/available. Reconciliation open; owner signature and campaign scope preserved pending approval, not overwritten by reviewer opinion. No rendered assets generated/reviewed or posts released.
+
+## 2026-12-24 PT • Claude first actual review received
+Claude completed a STORY.md-only read-only critique at input f1364c73004874b508f7ae0151ed049c7ebebb2e. Codex imported attributed summary to reviews/claude.md. Exact sibling source URLs then supplied for supplemental packet review; not claimed complete. No push permission granted, no Claude API invoked, no media generated. v2 proposal resolves toy-gift ambiguity, fragile knotting/tumble and explicit framing while preserving owner signature and original story goal.

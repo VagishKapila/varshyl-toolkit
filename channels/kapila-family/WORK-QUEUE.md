@@ -5,9 +5,9 @@ Claim by adding receipt with work ID, lane, exact commit, input versions and sta
 | Task | Owner | Status | Output / dependency |
 |---|---|---|---|
 | KF-REVIEW-CODEX | Codex | drafted | Independent story/art and marketing-lens notes; not Claude/Muse opinions |
-| KF-REVIEW-CLAUDE | Claude | request ready, dispatch pending | requests/CLAUDE.md → reviews/claude.md |
-| KF-REVIEW-MUSE | Muse | request ready, dispatch pending | requests/MUSE.md → reviews/muse.md |
-| KF-RECONCILE | Codex | waiting | Two actual reviews; accept/reject rationale and user-facing story |
+| KF-REVIEW-CLAUDE | Claude | first story review received; supplemental pending | requests/CLAUDE.md → reviews/claude.md |
+| KF-REVIEW-MUSE | Muse | received; Codex imported summary | requests/MUSE.md → reviews/muse.md |
+| KF-RECONCILE | Codex | waiting | Both first reviews received; supplemental Claude pending. PILOT-V2-PROPOSAL.md and reviews/RECONCILIATION.md record proposals |
 | KF-CAST | Codex + owner | waiting references | Private family roster; lock core host likeness first |
 | KF-STORYBOARD | assigned after review | held | Six accurate frames, no new paid animation |
 | KF-SAMPLE | unassigned | held | One priced/approved scene proving acting and sound |

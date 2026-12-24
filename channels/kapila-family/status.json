@@ -1,17 +1,20 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "independent-review",
+  "phase": "reviews-received;reconciliation-proposed",
   "repository_public": true,
   "publication_approved": false,
   "paid_generation_approved": false,
   "full_shared_skill_review_complete": false,
   "claude": {
-    "status": "request-ready",
-    "receipt": null
+    "status": "story-review-received;supplemental-packet-review-pending",
+    "input_commit": "f1364c73004874b508f7ae0151ed049c7ebebb2e",
+    "receipt": "reviews/claude.md",
+    "access": "read-only-public-packet; new push permission not granted"
   },
   "muse": {
-    "status": "request-ready",
-    "receipt": null
+    "status": "review-received-imported-summary",
+    "input_commit": "f1364c73004874b508f7ae0151ed049c7ebebb2e",
+    "receipt": "reviews/muse.md"
   },
   "cast": {
     "puppy": "approved",
