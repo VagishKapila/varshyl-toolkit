@@ -21,3 +21,6 @@ packages/mobile-payments/src/server/migrations.generated.ts
 packages/notifications/src/server/migrations.generated.ts
 packages/*/dist-bundled-test/
 packages/*/dist-bundled-verify/
+
+# Private media and cast references for shared story channels
+channels/*/.local/

@@ -200,3 +200,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for design philosophy and [CONTRIBUTING.m
 ## License
 
 Apache-2.0 © Vagish Kapila / Varshyl Inc. See [LICENSE](LICENSE).
+
+## Shared creative channels
+
+[Kapila Family Christmas → New Year](channels/kapila-family/README.md): shared story, critique and production handoffs for Codex, Claude and Muse. Private family assets stay out of this public repository.

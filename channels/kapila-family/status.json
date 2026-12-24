@@ -1,0 +1,27 @@
+{
+  "work_id": "KF-HOLIDAY-2026",
+  "phase": "independent-review",
+  "repository_public": true,
+  "publication_approved": false,
+  "paid_generation_approved": false,
+  "full_shared_skill_review_complete": false,
+  "claude": {
+    "status": "request-ready",
+    "receipt": null
+  },
+  "muse": {
+    "status": "request-ready",
+    "receipt": null
+  },
+  "cast": {
+    "puppy": "approved",
+    "woman": "approved-fictional",
+    "host": "revision-awaiting-approval",
+    "extended": "awaiting-references"
+  },
+  "release_target": {
+    "start": "2026-12-24",
+    "finale": "2027-01-01T08:00:00-08:00",
+    "state": "proposed-not-scheduled"
+  }
+}

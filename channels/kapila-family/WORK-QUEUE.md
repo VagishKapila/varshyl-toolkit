@@ -1,0 +1,17 @@
+# Shared queue
+
+Claim by adding receipt with work ID, lane, exact commit, input versions and status. Refresh before edits. Single owner per output. No worker can approve their own final release.
+
+| Task | Owner | Status | Output / dependency |
+|---|---|---|---|
+| KF-REVIEW-CODEX | Codex | drafted | Independent story/art and marketing-lens notes; not Claude/Muse opinions |
+| KF-REVIEW-CLAUDE | Claude | request ready, dispatch pending | requests/CLAUDE.md → reviews/claude.md |
+| KF-REVIEW-MUSE | Muse | request ready, dispatch pending | requests/MUSE.md → reviews/muse.md |
+| KF-RECONCILE | Codex | waiting | Two actual reviews; accept/reject rationale and user-facing story |
+| KF-CAST | Codex + owner | waiting references | Private family roster; lock core host likeness first |
+| KF-STORYBOARD | assigned after review | held | Six accurate frames, no new paid animation |
+| KF-SAMPLE | unassigned | held | One priced/approved scene proving acting and sound |
+| KF-PILOT | unassigned | held | Full 30sec project, sound stems and verified master |
+| KF-RELEASE | owner approval, operator TBD | not scheduled | exact final video/caption/account/date |
+
+Every shot packet: ID, worker, source version, duration, opening/end framing, camera and acting, protected anatomy/identity, scene light, toy/clothes continuity, title safe zone, audio needed, generation/edit tool + estimated/actual cost, job IDs, review frames, listening status, output checksum, next owner. Save editable source beside export in private library. Claims must distinguish generated, assembled, reviewed, approved, scheduled and live.
