@@ -10,9 +10,9 @@ Claim by adding receipt with work ID, lane, exact commit, input versions and sta
 | KF-RECONCILE | Codex | revised story approved for storyboard | Both actual reviews received. PILOT-V2-PROPOSAL.md and reviews/RECONCILIATION.md record proposals |
 | KF-CAST | Codex + owner | waiting references | Private family roster; lock core host likeness first |
 | KF-STORYBOARD | Codex | review ready, existing-art planning board | storyboard.html and storyboard-scenes-v2.json; new action frames not generated |
-| KF-SAMPLE | unassigned | held | One priced/approved scene proving acting and sound |
-| KF-PILOT | unassigned | held | Full 30sec project, sound stems and verified master |
-| KF-RELEASE | owner approval, operator TBD | not scheduled | exact final video/caption/account/date |
+| KF-SAMPLE | Codex | full30sec sample produced; owner says good start | PRODUCTION-RECEIPT.md |
+| KF-PILOT | Codex → Muse | sample/source ready; Christmas-only EN/ES ending edit pending | RELEASE-HANDOFF.md |
+| KF-RELEASE | Muse | owner-directed; final edits/access/verification pending | Return actual Instagram/TikTok URLs; not claimed live |
 
 Every shot packet: ID, worker, source version, duration, opening/end framing, camera and acting, protected anatomy/identity, scene light, toy/clothes continuity, title safe zone, audio needed, generation/edit tool + estimated/actual cost, job IDs, review frames, listening status, output checksum, next owner. Save editable source beside export in private library. Claims must distinguish generated, assembled, reviewed, approved, scheduled and live.
 
