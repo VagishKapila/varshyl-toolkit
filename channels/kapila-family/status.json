@@ -20,7 +20,8 @@
     "puppy": "approved",
     "woman": "approved-fictional",
     "host": "selected-for-current-storyboard",
-    "extended": "awaiting-references"
+    "extended": "approved: assets/extended-family-concepts-v3.png",
+    "boys": "approved: assets/three-brothers-concepts-v1.png"
   },
   "release_target": {
     "start": "2026-12-24",
@@ -53,5 +54,14 @@
   "christmas_ending": "Christmas only; bold title; no NewYear",
   "publisher": "Muse",
   "live_urls": {},
-  "media_delivery": "releases/christmas/manifest.json"
+  "media_delivery": "releases/christmas/manifest.json",
+  "episode_02": {
+    "title": "The Empty Box",
+    "owner": "Claude",
+    "stage": "handoff-prepared;delivery-pending",
+    "packet": "EPISODE-02-HANDOFF.md",
+    "script": "VIDEO-TWO-STORYBOARD.md",
+    "video_credit_budget": "not numerically authorized; no unpriced metered generation",
+    "release": "owner final review required"
+  }
 }

@@ -21,3 +21,6 @@ Every shot packet: ID, worker, source version, duration, opening/end framing, ca
 - Muse: advise ending/packaging, coordinate Christmas-only EN/ES text edit from existing footage, check final files/accounts, publish under owner direction and return verified personal Instagram/TikTok links.
 - Next film: Empty Box proposal; research against actual pilot response before production.
 - Jan1: separate NewYear film; do not mix holiday greeting into Christmas ending.
+
+## Episode two — superseding cast/production update
+All current cast approved. Claude assigned episode-two production; EPISODE-02-HANDOFF.md is canonical script/assets/roles packet. Muse packaging, GPT/Codex continuity and QA. Handoff preparation is not delivery acknowledgement or video completion. No new numerical credit budget; do not start unpriced metered generation.
