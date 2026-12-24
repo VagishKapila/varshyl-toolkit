@@ -15,3 +15,9 @@ Claim by adding receipt with work ID, lane, exact commit, input versions and sta
 | KF-RELEASE | owner approval, operator TBD | not scheduled | exact final video/caption/account/date |
 
 Every shot packet: ID, worker, source version, duration, opening/end framing, camera and acting, protected anatomy/identity, scene light, toy/clothes continuity, title safe zone, audio needed, generation/edit tool + estimated/actual cost, job IDs, review frames, listening status, output checksum, next owner. Save editable source beside export in private library. Claims must distinguish generated, assembled, reviewed, approved, scheduled and live.
+
+## Superseding release tasks
+- Codex: channel update and release handoff recorded.
+- Muse: advise ending/packaging, coordinate Christmas-only EN/ES text edit from existing footage, check final files/accounts, publish under owner direction and return verified personal Instagram/TikTok links.
+- Next film: Empty Box proposal; research against actual pilot response before production.
+- Jan1: separate NewYear film; do not mix holiday greeting into Christmas ending.

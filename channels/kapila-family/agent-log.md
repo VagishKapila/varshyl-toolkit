@@ -36,3 +36,6 @@ Price-only preparation: uploaded the selected generated character sheet to the c
 
 ## Full30sec sample complete
 Latest owner authorized full30sec paid sample, text and music. Produced3planned10sec sections,1200video credits total, no retries. Original30sec Sound cue and titles assembled into verified30sec1080x1920MP4. PRODUCTION-RECEIPT.md documents checks and audio-listening limitation. Local masters/source retained; not posted.
+
+## Owner feedback and release lane update
+Owner: full30sec sample is a good start; Muse to handle personal Instagram/TikTok publishing, tags and Stories and return verified links. Codex updates channel. Christmas-only ending requested, bold Merry Christmas; remove HappyNewYear from Christmas film, separate Jan1 release. English/Spanish planned. RELEASE-HANDOFF.md records required local text edit and actual-publication receipts. NEXT-EPISODE.md proposes Empty Box; no fresh research or results claimed. No new credits spent or posts made by Codex.

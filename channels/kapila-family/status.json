@@ -1,8 +1,8 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "full-30s-sample-ready-for-owner-review",
+  "phase": "christmas-ending-edit-and-muse-release-handoff",
   "repository_public": true,
-  "publication_approved": false,
+  "publication_approved": "owner assigns Muse personal-account release; ending edit and account access/verification still required",
   "paid_generation_approved": "one full30s sample per latest owner instruction",
   "full_shared_skill_review_complete": false,
   "claude": {
@@ -45,5 +45,12 @@
     "generation_started": false,
     "scope": "one character acting sample only; no full-film or new sound approval"
   },
-  "sample_actual_video_credits": 1200
+  "sample_actual_video_credits": 1200,
+  "languages": [
+    "en",
+    "es"
+  ],
+  "christmas_ending": "Christmas only; bold title; no NewYear",
+  "publisher": "Muse",
+  "live_urls": {}
 }
