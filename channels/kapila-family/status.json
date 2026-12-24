@@ -1,12 +1,12 @@
 {
   "work_id": "KF-HOLIDAY-2026",
-  "phase": "reviews-received;reconciliation-proposed",
+  "phase": "independent-reviews-complete;owner-story-decision-next",
   "repository_public": true,
   "publication_approved": false,
   "paid_generation_approved": false,
   "full_shared_skill_review_complete": false,
   "claude": {
-    "status": "story-review-received;supplemental-packet-review-pending",
+    "status": "packet-review-received;canonical-skill-fetch-gaps",
     "input_commit": "f1364c73004874b508f7ae0151ed049c7ebebb2e",
     "receipt": "reviews/claude.md",
     "access": "read-only-public-packet; new push permission not granted"
@@ -26,5 +26,6 @@
     "start": "2026-12-24",
     "finale": "2027-01-01T08:00:00-08:00",
     "state": "proposed-not-scheduled"
-  }
+  },
+  "reconciliation": "PILOT-V2-PROPOSAL.md"
 }

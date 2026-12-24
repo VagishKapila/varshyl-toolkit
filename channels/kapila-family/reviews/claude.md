@@ -19,3 +19,10 @@ Capabilities reported: supplied-footage cuts/assembly, reframing, overlays/subti
 
 ## Next owner
 Codex reconciles with Muse and owner goals. Supplemental full-packet receipt still pending. No final creative or production approval implied. No new media or credits spent.
+
+## Supplemental final packet receipt • actual Claude response
+Claude completed pass 2 against the same input commit and reports reading START-HERE.md, AGENTS.md, STORY.md, GROWTH.md, SLATE.md, SKILLS.md, EVIDENCE.md, agent-log.md and requests/CLAUDE.md. Canonical external skill fetches returned client errors; actual canonical-route read coverage in Claude's session remains zero. WORK-QUEUE, review template and skill-coverage were not read by Claude. This is an extended craft/packet review, not proof of full shared-standard conformance. Codex imported this summary from the actual app response; no Claude GitHub write.
+
+Claude confirms fiction/privacy/likeness rules exist elsewhere in packet and narrows initial finding to making each shot/story packet self-contained. Recommends Jan1 as the anchor with December releases conditional, rather than promising nine finished full films. Accepts keeping rabbit visibly in woman's lap; proposes later episodes keep it as a visible home memory, and finale offers a place rather than repeating toy-giving climax. Alternative bandana-origin proposal (welcome cloth matching toy mend) is not adopted because it changes the approved current costume/continuity; owner could choose later. Rejects rendering before sound, approval and actual pipeline readiness. Simulated dissent: calendar/production feasibility may be the bottleneck rather than hook optimization. No audience data supports that conclusion yet.
+
+Pass 2 reports no generation, rendering, spending, publication, scheduling, connector scope change or commits. Both actual reviewers have now returned critiques, with coverage/capability limits preserved. Next: owner reviews reconciled proposal, cast reference intake and costed pilot sample plan. No implied production/publication permission.
