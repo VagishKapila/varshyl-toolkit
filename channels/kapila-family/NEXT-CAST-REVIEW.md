@@ -1,0 +1,13 @@
+# Extended cast — still character review
+
+Latest corrections: owner accepts first sheet generally but dislikes Gariema's representation. Confirmed spelling G-A-R-I-E-M-A. “Gariema in the flower shirt” is unresolved: asked whether this requests a floral outfit, since supplied source maps her to striped sweater. Do not guess a different person. Father is Subhash; owner explicitly requests removing moustache. Targeted correction preserves all other approved features. A more-cartoon retry initiated before owner's acceptance failed with connection error; no usable result, no video credits. Do not repeat global restyle after acceptance. Gariema face/outfit revision remains pending clarification.
+
+Owner correction: boys are finished/approved. Do not reinterpret previous unclear transcript as a muscular-build or height revision. Current task is two nieces raised as daughters, two sisters, then parents. Owner authorizes borrowing recognizable features from supplied family photo; parents should retain more personal facial character while remaining animated. Other cast can be more stylized, with individual traits drawn from reference. Host remains the approved more-human character. No video generation authorized in this step.
+
+One six-panel concept sheet requested using built-in image generation, with owner-labelled family photo for appearance and approved brother sheet for rendering continuity. Labels: VAETA, ARGHYA, GARIMA, SURBHI, MOM, DAD. Name spelling Garima remains display convention from owner speech, not resolution of earlier spelled variant. No unrelated gentleman or partner added. Do not introduce all characters into episode two merely because their concept art exists.
+
+Prompt direction: warm premium dimensional 3D, six distinct age-appropriate adults; young nieces with long dark hair and distinct face/smile, attractive sisters in fifties with individual hair/face shapes, elderly mother gold shawl and pulled-back hair, elderly father pink kurta and bald crown/silver side hair. Parents retain closer resemblance, not photorealism. Proposed outfits adapt source palettes. Faces and age distinctions to be visually checked after generation; still concepts await owner approval.
+
+Startup instructions consulted; previously recorded shared skill-coverage gaps remain, no claim of exhaustive reread. No video, music or audio generation and no posting. Preserve approved boys and Empty Box story.
+
+Corrected sheet: assets/extended-family-concepts-v2.png. Visually verified Subhash clean-shaven and GARIEMA spelled correctly. Other approved characters retained. Gariema resemblance/floral-shirt clarification still pending; no claim that her face correction is complete. No video credits spent.
